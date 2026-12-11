@@ -14,8 +14,8 @@ why investigators: sonnet
 why synthesizer: opus
 reflect tooling: sonnet
 reflect judgment, divergent, synthesizer: opus
-arena runners: opus, sonnet
-arena cross-judge pool: opus, sonnet
+arena runners: opus medium, opus xhigh
+arena cross-judge pool: opus medium, opus xhigh
 swarm workers: sonnet
-architect runners: opus, sonnet
-interrogate reviewers: opus, sonnet
+architect runners: opus medium, opus xhigh
+interrogate reviewers: opus medium, opus xhigh
